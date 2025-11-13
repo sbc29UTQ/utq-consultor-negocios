@@ -1,0 +1,548 @@
+{
+  "frameworks": [
+    {
+      "id": "business_model_canvas",
+      "name": "Business Model Canvas",
+      "category": "estrategia",
+      "description": "Herramienta visual de gestión estratégica que permite desarrollar y documentar modelos de negocio nuevos o existentes en un lienzo estructurado.",
+      "use_cases": [
+        "Diseñar un nuevo modelo de negocio",
+        "Analizar modelos de competidores",
+        "Comunicar la estrategia empresarial",
+        "Innovar en modelos existentes"
+      ],
+      "components": [
+        {
+          "name": "Segmentos de Clientes",
+          "description": "¿Para quién creamos valor? ¿Quiénes son nuestros clientes más importantes?",
+          "questions": [
+            "¿Cuáles son los diferentes grupos de personas u organizaciones a los que se dirige?",
+            "¿Qué necesidades específicas tiene cada segmento?"
+          ]
+        },
+        {
+          "name": "Propuesta de Valor",
+          "description": "¿Qué valor entregamos al cliente? ¿Qué problema resolvemos?",
+          "questions": [
+            "¿Qué productos o servicios ofrecemos a cada segmento?",
+            "¿Qué beneficios diferenciadores proporcionamos?"
+          ]
+        },
+        {
+          "name": "Canales",
+          "description": "¿A través de qué canales llegamos a nuestros segmentos de clientes?",
+          "questions": [
+            "¿Cómo preferimos llegar a nuestros clientes?",
+            "¿Qué canales son más eficientes?"
+          ]
+        },
+        {
+          "name": "Relaciones con Clientes",
+          "description": "¿Qué tipo de relación esperan los diferentes segmentos?",
+          "questions": [
+            "¿Cómo adquirimos, retenemos y aumentamos clientes?",
+            "¿Qué nivel de interacción requieren?"
+          ]
+        },
+        {
+          "name": "Fuentes de Ingresos",
+          "description": "¿Por qué valor están dispuestos a pagar nuestros clientes?",
+          "questions": [
+            "¿Cómo genera ingresos cada segmento?",
+            "¿Cuál es el modelo de precios?"
+          ]
+        },
+        {
+          "name": "Recursos Clave",
+          "description": "¿Qué recursos clave requiere nuestra propuesta de valor?",
+          "questions": [
+            "¿Qué activos físicos, intelectuales, humanos o financieros son esenciales?",
+            "¿Qué recursos necesitamos adquirir?"
+          ]
+        },
+        {
+          "name": "Actividades Clave",
+          "description": "¿Qué actividades clave requiere nuestra propuesta de valor?",
+          "questions": [
+            "¿Qué actividades son críticas para entregar valor?",
+            "¿Qué procesos son fundamentales?"
+          ]
+        },
+        {
+          "name": "Alianzas Clave",
+          "description": "¿Quiénes son nuestros socios y proveedores clave?",
+          "questions": [
+            "¿Qué alianzas estratégicas necesitamos?",
+            "¿Qué actividades realizan los socios?"
+          ]
+        },
+        {
+          "name": "Estructura de Costos",
+          "description": "¿Cuáles son los costos más importantes del modelo?",
+          "questions": [
+            "¿Cuáles son los recursos y actividades más costosos?",
+            "¿El modelo es orientado al costo o al valor?"
+          ]
+        }
+      ],
+      "steps": [
+        "Identifica los segmentos de clientes objetivo",
+        "Define la propuesta de valor única para cada segmento",
+        "Determina los canales de distribución y comunicación",
+        "Establece el tipo de relación con cada segmento",
+        "Identifica las fuentes de ingresos",
+        "Lista los recursos clave necesarios",
+        "Define las actividades clave del negocio",
+        "Identifica alianzas y socios estratégicos",
+        "Calcula la estructura de costos del modelo"
+      ],
+      "image_url": "https://www.strategyzer.com/hubfs/business-model-canvas.png"
+    },
+    {
+      "id": "lean_canvas",
+      "name": "Lean Canvas",
+      "category": "estrategia",
+      "description": "Versión adaptada del Business Model Canvas, diseñada específicamente para startups y emprendimientos que operan en condiciones de alta incertidumbre.",
+      "use_cases": [
+        "Validar ideas de negocio rápidamente",
+        "Documentar supuestos clave de startups",
+        "Pivotar modelos de negocio",
+        "Comunicar la visión a inversores"
+      ],
+      "components": [
+        {
+          "name": "Problema",
+          "description": "Los 3 principales problemas que resuelves",
+          "questions": ["¿Cuál es el problema real que enfrentan tus clientes?"]
+        },
+        {
+          "name": "Segmentos de Clientes",
+          "description": "Usuarios objetivo y early adopters",
+          "questions": ["¿Quiénes son tus primeros usuarios?"]
+        },
+        {
+          "name": "Propuesta de Valor Única",
+          "description": "Mensaje claro y diferenciador",
+          "questions": ["¿Por qué eres diferente y vale la pena prestar atención?"]
+        },
+        {
+          "name": "Solución",
+          "description": "Las 3 principales características de tu solución",
+          "questions": ["¿Cómo resuelves el problema?"]
+        },
+        {
+          "name": "Canales",
+          "description": "Caminos hacia los clientes",
+          "questions": ["¿Cómo llegas a tus clientes?"]
+        },
+        {
+          "name": "Fuentes de Ingresos",
+          "description": "Modelo de ingresos y precios",
+          "questions": ["¿Cómo ganas dinero?"]
+        },
+        {
+          "name": "Estructura de Costos",
+          "description": "Costos fijos y variables",
+          "questions": ["¿Cuáles son tus costos principales?"]
+        },
+        {
+          "name": "Métricas Clave",
+          "description": "Indicadores críticos de éxito",
+          "questions": ["¿Qué números clave mides?"]
+        },
+        {
+          "name": "Ventaja Competitiva",
+          "description": "Algo que no puede ser copiado fácilmente",
+          "questions": ["¿Qué te hace difícil de replicar?"]
+        }
+      ],
+      "steps": [
+        "Identifica el problema principal de tus clientes",
+        "Define tus segmentos de clientes y early adopters",
+        "Crea tu propuesta de valor única",
+        "Diseña la solución mínima viable",
+        "Determina tus canales de adquisición",
+        "Define tu modelo de ingresos",
+        "Calcula tu estructura de costos",
+        "Establece las métricas clave a seguir",
+        "Identifica tu ventaja competitiva sostenible"
+      ],
+      "image_url": "https://leanstack.com/LeanCanvas.png"
+    },
+    {
+      "id": "swot",
+      "name": "Análisis SWOT (FODA)",
+      "category": "estrategia",
+      "description": "Herramienta de análisis estratégico que examina Fortalezas, Oportunidades, Debilidades y Amenazas de una organización o proyecto.",
+      "use_cases": [
+        "Análisis estratégico organizacional",
+        "Evaluación de proyectos",
+        "Toma de decisiones estratégicas",
+        "Planificación competitiva"
+      ],
+      "components": [
+        {
+          "name": "Fortalezas (Strengths)",
+          "description": "Factores internos positivos que dan ventaja competitiva",
+          "questions": [
+            "¿Qué hacemos bien?",
+            "¿Qué recursos únicos tenemos?",
+            "¿Qué perciben otros como nuestras fortalezas?"
+          ]
+        },
+        {
+          "name": "Oportunidades (Opportunities)",
+          "description": "Factores externos positivos que pueden ser aprovechados",
+          "questions": [
+            "¿Qué tendencias del mercado son favorables?",
+            "¿Qué cambios tecnológicos podemos aprovechar?",
+            "¿Qué necesidades del mercado no están cubiertas?"
+          ]
+        },
+        {
+          "name": "Debilidades (Weaknesses)",
+          "description": "Factores internos negativos que representan desventajas",
+          "questions": [
+            "¿Qué podemos mejorar?",
+            "¿Qué recursos nos faltan?",
+            "¿Qué perciben otros como nuestras debilidades?"
+          ]
+        },
+        {
+          "name": "Amenazas (Threats)",
+          "description": "Factores externos negativos que pueden afectar negativamente",
+          "questions": [
+            "¿Qué obstáculos enfrentamos?",
+            "¿Qué están haciendo los competidores?",
+            "¿Qué cambios regulatorios nos afectan?"
+          ]
+        }
+      ],
+      "steps": [
+        "Identifica las fortalezas internas de la organización",
+        "Lista las debilidades que deben mejorarse",
+        "Analiza las oportunidades externas del entorno",
+        "Identifica las amenazas externas potenciales",
+        "Cruza fortalezas con oportunidades (estrategias ofensivas)",
+        "Cruza fortalezas con amenazas (estrategias defensivas)",
+        "Cruza debilidades con oportunidades (estrategias adaptativas)",
+        "Cruza debilidades con amenazas (estrategias de supervivencia)",
+        "Desarrolla plan de acción basado en el análisis"
+      ],
+      "image_url": "https://www.mindtools.com/media/Diagrams/SWOT-Analysis.jpg"
+    },
+    {
+      "id": "sipoc",
+      "name": "Diagrama SIPOC",
+      "category": "procesos",
+      "description": "Herramienta de mapeo de procesos que identifica Proveedores (Suppliers), Entradas (Inputs), Procesos (Process), Salidas (Outputs) y Clientes (Customers).",
+      "use_cases": [
+        "Mapear procesos de alto nivel",
+        "Identificar stakeholders del proceso",
+        "Mejorar procesos existentes",
+        "Documentar flujos de trabajo"
+      ],
+      "components": [
+        {
+          "name": "Suppliers (Proveedores)",
+          "description": "Quién proporciona los insumos al proceso",
+          "questions": [
+            "¿Quién provee los recursos necesarios?",
+            "¿De dónde vienen las entradas?"
+          ]
+        },
+        {
+          "name": "Inputs (Entradas)",
+          "description": "Recursos, información o materiales necesarios",
+          "questions": [
+            "¿Qué se necesita para ejecutar el proceso?",
+            "¿Qué información es requerida?"
+          ]
+        },
+        {
+          "name": "Process (Proceso)",
+          "description": "Actividades que transforman las entradas en salidas",
+          "questions": [
+            "¿Cuáles son los pasos principales?",
+            "¿Qué actividades se realizan?"
+          ]
+        },
+        {
+          "name": "Outputs (Salidas)",
+          "description": "Productos, servicios o información resultante",
+          "questions": [
+            "¿Qué produce el proceso?",
+            "¿Cuál es el resultado final?"
+          ]
+        },
+        {
+          "name": "Customers (Clientes)",
+          "description": "Quién recibe las salidas del proceso",
+          "questions": [
+            "¿Quién utiliza los resultados?",
+            "¿Quién se beneficia del proceso?"
+          ]
+        }
+      ],
+      "steps": [
+        "Define el proceso a analizar con nombre y alcance",
+        "Identifica las salidas principales del proceso",
+        "Identifica los clientes que reciben esas salidas",
+        "Identifica las entradas necesarias para el proceso",
+        "Identifica los proveedores de esas entradas",
+        "Mapea los pasos principales del proceso (4-7 pasos)",
+        "Valida el diagrama con los participantes del proceso",
+        "Identifica oportunidades de mejora"
+      ],
+      "image_url": "https://www.isixsigma.com/wp-content/uploads/2020/04/SIPOC-Diagram.png"
+    },
+    {
+      "id": "pdca",
+      "name": "Ciclo PDCA (PHVA)",
+      "category": "procesos",
+      "description": "Metodología iterativa de mejora continua que consiste en Planificar, Hacer, Verificar y Actuar (Plan, Do, Check, Act).",
+      "use_cases": [
+        "Implementar mejora continua",
+        "Resolver problemas sistemáticamente",
+        "Optimizar procesos",
+        "Gestión de calidad"
+      ],
+      "components": [
+        {
+          "name": "Plan (Planificar)",
+          "description": "Identificar el problema y planificar la solución",
+          "questions": [
+            "¿Cuál es el problema u oportunidad?",
+            "¿Qué datos necesitamos?",
+            "¿Cuál es el plan de acción?"
+          ]
+        },
+        {
+          "name": "Do (Hacer)",
+          "description": "Implementar el plan en pequeña escala",
+          "questions": [
+            "¿Cómo ejecutamos el plan piloto?",
+            "¿Qué recursos necesitamos?",
+            "¿Cómo documentamos el proceso?"
+          ]
+        },
+        {
+          "name": "Check (Verificar)",
+          "description": "Medir y analizar los resultados",
+          "questions": [
+            "¿Los resultados coinciden con lo esperado?",
+            "¿Qué funcionó y qué no?",
+            "¿Qué aprendimos?"
+          ]
+        },
+        {
+          "name": "Act (Actuar)",
+          "description": "Estandarizar las mejoras o ajustar el plan",
+          "questions": [
+            "¿Implementamos la solución a gran escala?",
+            "¿Qué ajustes necesitamos?",
+            "¿Cómo institucionalizamos las mejoras?"
+          ]
+        }
+      ],
+      "steps": [
+        "Identifica el problema u oportunidad de mejora",
+        "Analiza la situación actual con datos",
+        "Desarrolla un plan de mejora específico",
+        "Implementa el plan en pequeña escala (piloto)",
+        "Mide y documenta los resultados obtenidos",
+        "Compara resultados con los objetivos planificados",
+        "Si es exitoso, estandariza la mejora; si no, ajusta",
+        "Institucionaliza las mejoras y reinicia el ciclo"
+      ],
+      "image_url": "https://kanbanize.com/wp-content/uploads/website-images/kanban-resources/pdca-cycle.png"
+    },
+    {
+      "id": "customer_journey_map",
+      "name": "Customer Journey Map",
+      "category": "innovacion",
+      "description": "Visualización de la experiencia completa del cliente a través de todos los puntos de contacto con la organización.",
+      "use_cases": [
+        "Mejorar la experiencia del cliente",
+        "Identificar puntos de dolor",
+        "Diseñar servicios centrados en el usuario",
+        "Optimizar touchpoints críticos"
+      ],
+      "components": [
+        {
+          "name": "Persona",
+          "description": "Perfil del cliente típico",
+          "questions": [
+            "¿Quién es nuestro cliente?",
+            "¿Cuáles son sus necesidades y objetivos?"
+          ]
+        },
+        {
+          "name": "Fases del Journey",
+          "description": "Etapas por las que pasa el cliente",
+          "questions": [
+            "¿Cuáles son las etapas principales? (Awareness, Consideration, Purchase, Retention, Advocacy)",
+            "¿Qué hace el cliente en cada fase?"
+          ]
+        },
+        {
+          "name": "Touchpoints",
+          "description": "Puntos de contacto con la marca",
+          "questions": [
+            "¿Dónde interactúa el cliente con nosotros?",
+            "¿Qué canales utiliza?"
+          ]
+        },
+        {
+          "name": "Emociones",
+          "description": "Estado emocional del cliente en cada fase",
+          "questions": [
+            "¿Cómo se siente el cliente?",
+            "¿Qué le genera frustración o satisfacción?"
+          ]
+        },
+        {
+          "name": "Pain Points",
+          "description": "Problemas o frustraciones del cliente",
+          "questions": [
+            "¿Qué obstáculos enfrenta?",
+            "¿Qué le genera insatisfacción?"
+          ]
+        },
+        {
+          "name": "Oportunidades",
+          "description": "Áreas de mejora identificadas",
+          "questions": [
+            "¿Cómo podemos mejorar la experiencia?",
+            "¿Qué innovaciones podemos implementar?"
+          ]
+        }
+      ],
+      "steps": [
+        "Define la persona o segmento de cliente a mapear",
+        "Identifica las fases del journey del cliente",
+        "Lista los touchpoints en cada fase",
+        "Documenta las acciones del cliente en cada touchpoint",
+        "Captura las emociones y pensamientos del cliente",
+        "Identifica los pain points y momentos de verdad",
+        "Descubre oportunidades de mejora",
+        "Prioriza acciones de mejora basadas en impacto"
+      ],
+      "image_url": "https://www.nngroup.com/articles/customer-journey-mapping/"
+    },
+    {
+      "id": "value_proposition_canvas",
+      "name": "Value Proposition Canvas",
+      "category": "estrategia",
+      "description": "Herramienta que ayuda a diseñar propuestas de valor que realmente encajen con las necesidades y deseos de los clientes.",
+      "use_cases": [
+        "Diseñar productos que los clientes quieren",
+        "Validar encaje producto-mercado",
+        "Mejorar propuestas de valor existentes",
+        "Comunicar valor al cliente"
+      ],
+      "components": [
+        {
+          "name": "Customer Jobs",
+          "description": "Trabajos que el cliente intenta realizar",
+          "questions": [
+            "¿Qué tareas intenta completar el cliente?",
+            "¿Qué problemas intenta resolver?"
+          ]
+        },
+        {
+          "name": "Pains",
+          "description": "Frustraciones y obstáculos del cliente",
+          "questions": [
+            "¿Qué le molesta al cliente?",
+            "¿Qué riesgos teme?"
+          ]
+        },
+        {
+          "name": "Gains",
+          "description": "Beneficios que el cliente espera",
+          "questions": [
+            "¿Qué desea el cliente?",
+            "¿Qué le haría feliz?"
+          ]
+        },
+        {
+          "name": "Products & Services",
+          "description": "Oferta de valor",
+          "questions": [
+            "¿Qué productos/servicios ofreces?",
+            "¿Qué características tienen?"
+          ]
+        },
+        {
+          "name": "Pain Relievers",
+          "description": "Cómo alivias los dolores del cliente",
+          "questions": [
+            "¿Cómo eliminas frustraciones?",
+            "¿Cómo reduces riesgos?"
+          ]
+        },
+        {
+          "name": "Gain Creators",
+          "description": "Cómo creas beneficios para el cliente",
+          "questions": [
+            "¿Cómo produces resultados deseados?",
+            "¿Cómo superas expectativas?"
+          ]
+        }
+      ],
+      "steps": [
+        "Identifica los trabajos del cliente (funcionales, sociales, emocionales)",
+        "Lista los pains (obstáculos, riesgos, frustraciones)",
+        "Lista los gains (deseos, expectativas, necesidades)",
+        "Define tus productos y servicios",
+        "Describe cómo alivias cada pain específico",
+        "Describe cómo creas cada gain específico",
+        "Evalúa el encaje entre propuesta y cliente",
+        "Itera basado en feedback real"
+      ],
+      "image_url": "https://www.strategyzer.com/hubfs/value-proposition-canvas.png"
+    },
+    {
+      "id": "okr",
+      "name": "OKR (Objectives and Key Results)",
+      "category": "estrategia",
+      "description": "Framework de gestión de objetivos que define Objetivos ambiciosos y Resultados Clave medibles para alcanzarlos.",
+      "use_cases": [
+        "Alinear equipos hacia objetivos comunes",
+        "Medir progreso de iniciativas estratégicas",
+        "Fomentar enfoque y priorización",
+        "Aumentar transparencia organizacional"
+      ],
+      "components": [
+        {
+          "name": "Objectives",
+          "description": "Metas cualitativas ambiciosas e inspiradoras",
+          "questions": [
+            "¿Qué queremos lograr?",
+            "¿Cuál es nuestra meta aspiracional?"
+          ]
+        },
+        {
+          "name": "Key Results",
+          "description": "Resultados medibles que indican progreso",
+          "questions": [
+            "¿Cómo medimos el éxito?",
+            "¿Qué métricas indican que logramos el objetivo?"
+          ]
+        }
+      ],
+      "steps": [
+        "Define 3-5 objetivos estratégicos por periodo (trimestre)",
+        "Para cada objetivo, establece 3-5 resultados clave medibles",
+        "Asegura que los objetivos sean ambiciosos pero alcanzables",
+        "Verifica que los KR sean específicos, medibles y con deadline",
+        "Comunica OKRs a toda la organización",
+        "Revisa progreso semanalmente",
+        "Evalúa resultados al final del periodo",
+        "Aprende y ajusta para el siguiente ciclo"
+      ],
+      "image_url": "https://www.whatmatters.com/resources/okr-meaning-definition-example"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Herramientas funcionales del sistema."""
